@@ -21,8 +21,8 @@
 
 ### 💫 About Me
 
-- 🚀 **Currently Pursuing:** Post Graduate Diploma in Computer Applications (**PGDCA**), paving the way towards **MCA** 💻.
-- 🎓 **Background:** Graduate in **B.Com Computer Applications** — blending my business knowledge with computer science 😁.
+- 🚀 **Currently Pursuing:** **MCA** Masters in Computer Application 💻.
+- 🎓 **Background:** Graduated in **B.Com Computer Applications**, Post Graduate Diploma in Computer Applications (**PGDCA**), — blending my business knowledge with computer science 😁.
 - 🛠️ **Daily Driver:** Dual-booting **Arch Linux** and **Windows** on laptop for - productivity & **Samsung A32** - **Android, OneUI** for daily driver.
 - ⚡ **Obsession:** Keeping up with ever-changing technology, exploring internet and its trends, and enjoy chilling with music.
 
