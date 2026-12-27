@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Google+Sans&weight=600&size=24&pause=1000&width=435&lines=Hi+there!+%40itsmeleju;Welcome+to+my+Tech+Space" alt="into" />
 <img src="https://c.tenor.com/77rqMj3uomoAAAAC/tenor.gif"&theme=fun-panic_cat" width="90" alt="cat-panic" />
   <p align="center">
-    <strong>🎓 Pursuing PGDCA | 📊 B.Com Computer Graduate | 💻 Techie & Android Enthusiast</strong>
+    <strong>🎓 Pursuing MCA | 📊 B.Com CA + PGDCA | 💻 Techie & Android Enthusiast</strong>
   </p>
 
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3U0bmt0M3AxeWl6bmtvYXA4dzN4eHd0MmJodDQycmNvd2R3aXN3diZlcD12MV9pbnRlcm5hbF9naWZfYnlfaG9udXNfYmFubmVyX2lkJmN0PWc/Q87XPC9BccO1G/giphy.gif" width="100%" alt="Coding Banner" style="border-radius: 10px;"/>
@@ -21,26 +21,26 @@
 
 ### 💫 About Me
 
-- 🚀 **Currently Pursuing:** **MCA** Masters in Computer Application 💻.
-- 🎓 **Background:** Graduated in **B.Com Computer Applications**, Post Graduate Diploma in Computer Applications (**PGDCA**), — blending my business knowledge with computer science 😁.
-- 🛠️ **Daily Driver:** Dual-booting **Arch Linux** and **Windows** on laptop for - productivity & **Samsung A32** - **Android, OneUI** for daily driver.
+- 🚀 **Currently Pursuing:** Masters in Computer Application **(MCA)** 💻.
+- 🎓 **Background:** Graduated in **B.Com Computer Applications**, Post Graduate Diploma in Computer Applications **(PGDCA)**, — blending my business knowledge with computer science 😁.
+- 🛠️ **Daily Driver:** Dual-booting **Arch Linux** and **Windows** on laptop for - productivity & **Samsung A32** - **Android, OneUI** as daily driver.
 - ⚡ **Obsession:** Keeping up with ever-changing technology, exploring internet and its trends, and enjoy chilling with music.
 
 ---
 
 ### 🛠️ Current Focus & Featured Project
 
-I am actively developing and maintaining custom samsung kernel to integrate additional features and performance out of my main device.
+I am actively developing and maintaining custom Samsung kernel to integrate additional features and performance out of my main device.
 
 <div align="center">
-  <a href="https://github.com/itsmeleju/android_kernel_samsung_mt6768">
-    <img src="https://github.com/itsmeleju/itsmeleju/blob/main/photo_2026-05-28_23-31-07.jpg" width=400 length=600 &repo=android_kernel_samsung_mt6768&theme=tokyonight" alt="NoobieKernel" />
+  <a href="https://github.com/itsmeleju/NoobieKernelRE">
+    <img src="https://github.com/itsmeleju/itsmeleju/blob/main/photo_2026-05-28_23-31-07.jpg" width=400 length=600 &repo=NoobieKernelRE&theme=tokyonight" alt="NoobieKernelRE" />
   </a>
 </div>
 
-- 📱 **Project:** [NoobieKernel (android_kernel_samsung_mt6768)](https://github.com/itsmeleju/android_kernel_samsung_mt6768)
+- 📱 **Project:** [NoobieKernelRE](https://github.com/itsmeleju/NoobieKernelRE)
 - 🔧 **Target:** [Samsung A32 4G](https://www.gsmarena.com/samsung_galaxy_a32-10753.php) (MediaTek MT6768)
-- 🎯 **Goal:** Kernel compiling, optimization, learning new skill, and building a smooth, customized Android kernel from source.
+- 🎯 **Goal:** Kernel compiling, optimization, learning new skill, and building, to be part of Android custom community.
 
 ---
 
